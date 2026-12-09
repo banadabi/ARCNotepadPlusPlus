@@ -1,0 +1,11 @@
+ARCNotepad++ connection and reversible installer code is adapted from:
+ARCMOffice — https://github.com/banadabi/ARCMOffice
+Copyright (c) 2026 banadabi. MIT License (included in LICENSE).
+
+Notepad++, WinBoat and FreeRDP are separately installed third-party software.
+Their program binaries, icons and source code are not redistributed here.
+Notepad++: https://notepad-plus-plus.org/
+WinBoat: https://github.com/winboat-org/winboat
+FreeRDP: https://github.com/FreeRDP/FreeRDP
+
+The integration and original illustrations are independent community work.

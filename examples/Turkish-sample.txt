@@ -1,0 +1,3 @@
+﻿ARCNotepad++
+Türkçe: ÇĞİÖŞÜ çğıöşü
+VALUE=123
